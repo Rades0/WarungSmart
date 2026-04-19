@@ -1,3 +1,4 @@
+alert("backend aktif");
 let barang = JSON.parse(localStorage.getItem("barang")) || [];
 
 tampilkanBarang();
